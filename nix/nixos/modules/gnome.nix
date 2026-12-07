@@ -19,7 +19,7 @@
     # gnomeExtensions.rounded-window-corners
     tuba
     cartridges
-    cavalier
+    cavasik
     # apostrophe
     gnome-tweaks
     gsettings-desktop-schemas
@@ -62,7 +62,8 @@
       # Change default background
       [org.gnome.mutter]
       check-alive-timeout=60000
-      experimental-features=['scale-monitor-framebuffer']
+      # experimental-features=['scale-monitor-framebuffer'] was dropped in mutter 51:
+      # fractional scaling is on by default since GNOME 50 and the key no longer exists
     '';
 
     extraGSettingsOverridePackages = [
